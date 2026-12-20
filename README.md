@@ -72,6 +72,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Notion AI](https://www.notion.so/product/ai): Generate summaries and insights from your notes using AI.
 - [Evernote](https://evernote.com/features/ai): Enhance note-taking with AI-powered organization and search.
 - [Obsidian](https://obsidian.md/): Personal knowledge base with AI plugins for note management.
+- [ReMynd](https://remyndai.com/): macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - [Roam Research](https://roamresearch.com/): Note-taking tool with AI-assisted linking and organization.
 - [Mem](https://mem.ai/): AI-powered note-taking app that organizes information automatically.
 
