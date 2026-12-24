@@ -81,6 +81,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Process Street](https://www.process.st/): Manage workflows and checklists with AI-powered features.
 - [Kissflow](https://kissflow.com/): Workflow management platform with AI-driven automation.
 - [Pipefy](https://www.pipefy.com/): Automate and manage workflows with AI assistance.
+- [Autotouch AI](https://www.autotouch.ai/): Automate B2B sales research, contact enrichment, and multichannel outbound workflows with human-in-the-loop approval and 2-way Attio/HubSpot sync.
 
 ## 🛠️ [AI SOP](https://submitaitools.org/category/best-ai-sop-tools) (Standard Operating Procedures)
 - [Scribe](https://scribehow.com/tools/sop-generator): Create professional SOPs in seconds with AI.
